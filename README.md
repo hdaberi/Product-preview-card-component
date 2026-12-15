@@ -35,8 +35,8 @@ Design widths: mobile 375px, desktop 1440px. Colors, fonts and sizes are listed 
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Add solution URL here](https://github.com/hdaberi/Product-preview-card-component)
+
 
 ## Getting started
 
@@ -100,9 +100,9 @@ Describe how you used AI tools (if any) during this project:
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- GitHub - [@yourusername](https://github.com/yourusername)
+
+- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/hdaberi)
+- GitHub - [@yourusername](https://github.com/hdaberi/Product-preview-card-component)
 
 ## Acknowledgments
 
