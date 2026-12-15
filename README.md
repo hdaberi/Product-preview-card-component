@@ -31,7 +31,7 @@ Design widths: mobile 375px, desktop 1440px. Colors, fonts and sizes are listed 
 
 ### Screenshot
 
-![Screenshot of the solution](./src/assets/screenshot.jpg)
+![Screenshot of the solution](./src/assets/images/screenshot.jpg)
 
 ### Links
 
