@@ -16,7 +16,7 @@ export default Card
 function PictureContent() {
     return <picture class="card__media">
         <source media="(min-width: 37.5em)" srcset="../../src/assets/images/image-product-desktop.jpg" />
-        <img class="card__image" src="image-product-mobile.jpg" alt="..." />
+        <img class="card__image" src="../../src/assets/images/image-product-mobile.jpg" alt="..." />
     </picture>
 }
 
