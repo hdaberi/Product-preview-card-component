@@ -101,8 +101,8 @@ Describe how you used AI tools (if any) during this project:
 ## Author
 
 
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/hdaberi)
-- GitHub - [@yourusername](https://github.com/hdaberi/Product-preview-card-component)
+- Frontend Mentor - [@hdaberi](https://www.frontendmentor.io/profile/hdaberi)
+- GitHub - [@hdaberi](https://github.com/hdaberi/Product-preview-card-component)
 
 ## Acknowledgments
 
