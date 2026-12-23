@@ -10,7 +10,9 @@ const cardDetail = [{
 function App() {
     return (
 
-        <Card cardDetail={cardDetail} />
+        <main className="container">
+            <Card cardDetail={cardDetail} />
+        </main>
     )
 }
 

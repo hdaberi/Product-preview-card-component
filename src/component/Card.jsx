@@ -1,9 +1,10 @@
-const imageDesktop = '../../src/assets/images/image-product-desktop.jpg'
-const imageMobile = '../../src/assets/images/image-product-mobile.jpg'
+import imageDesktop from '../assets/images/image-product-desktop.jpg'
+import imageMobile from '../assets/images/image-product-mobile.jpg'
+import iconCart from '../assets/images/icon-cart.svg'
 
 function Card({ cardDetail }) {
     return (
-        <article class="card">
+        <article className="card">
             <PictureContent />
             <CardContent cardDetail={cardDetail} />
 
@@ -15,29 +16,29 @@ export default Card
 
 
 function PictureContent() {
-    return <picture class="card__media">
-        <source media="(min-width: 37.5em)" srcset={imageDesktop} />
-        <img class="card__image" src={imageMobile} alt="Perfume mobile image" />
+    return <picture className="card__media">
+        <source media="(min-width: 37.5em)" srcSet={imageDesktop} />
+        <img className="card__image" src={imageMobile} alt="Perfume mobile image" />
     </picture>
 }
 
 function CardContent({ cardDetail }) {
     return (
         cardDetail.map((card) => {
-            return <div class="card__content">
-                <p class="card__category">{card.category}</p>
-                <h1 class="card__title">{card.title}</h1>
-                <p class="card__description">{card.description}</p>
+            return <div className="card__content" key={card.title}>
+                <p className="card__category">{card.category}</p>
+                <h1 className="card__title">{card.title}</h1>
+                <p className="card__description">{card.description}</p>
 
-                <p class="card__price">
-                    <span class="card__price-current">${card.priceCurrent}</span>
-                    <s class="card__price-original">
-                        <span class="visually-hidden">Original price:</span> ${card.originalPrice}
+                <p className="card__price">
+                    <span className="card__price-current">${card.priceCurrent}</span>
+                    <s className="card__price-original">
+                        <span className="visually-hidden">Original price:</span> ${card.originalPrice}
                     </s>
                 </p>
 
-                <button class="btn" type="button">
-                    <img class="btn__icon" src="../../src/assets/images/icon-cart.svg" alt="Add to Cart" />
+                <button className="btn" type="button">
+                    <img className="btn__icon" src={iconCart} alt="" />
                     Add to Cart
                 </button>
             </div>

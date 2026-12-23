@@ -65,8 +65,7 @@ html {
 }
 
 body {
-  min-height: 100vh;
-  min-height: 100svh;
+  min-block-size: 100svh;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -76,7 +75,7 @@ img,
 picture,
 svg {
   display: block;
-  max-width: 100%;
+  max-inline-size: 100%;
 }
 
 input,
@@ -97,15 +96,6 @@ p {
   overflow-wrap: break-word;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-  }
-}
-
 /* ==========================================================================
    Base
    ========================================================================== */
@@ -117,9 +107,9 @@ body {
   background-color: var(--color-cream);
 }
 
-#root {
-  min-height: 100vh;
-  min-height: 100svh;
+/* <main>: centers the card on the page */
+.container {
+  min-block-size: 100svh;
   display: grid;
   place-items: center;
   padding: var(--space-sm);
@@ -130,8 +120,8 @@ body {
    ========================================================================== */
 .visually-hidden {
   position: absolute;
-  width: 1px;
-  height: 1px;
+  inline-size: 1px;
+  block-size: 1px;
   padding: 0;
   margin: -1px;
   overflow: hidden;
